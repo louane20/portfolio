@@ -33,7 +33,6 @@ function crossCheck(profile) {
   profile.education.items.forEach((i) => register(i.id, 'education'));
   profile.projects.items.forEach((i) => register(i.id, 'projects'));
   profile.credentials.certifications.forEach((i) => register(i.id, 'credentials.certifications'));
-  profile.credentials.awards.forEach((i) => register(i.id, 'credentials.awards'));
 
   const areaIds = new Set();
   for (const area of profile.expertise.areas) {
