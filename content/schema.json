@@ -349,10 +349,12 @@
     "credentials": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["certifications_heading", "certifications"],
+      "required": ["certifications_heading", "awards_heading", "certifications", "awards"],
       "properties": {
         "certifications_heading": { "$ref": "#/$defs/i18n" },
+        "awards_heading": { "$ref": "#/$defs/i18n" },
         "certifications": { "type": "array", "items": { "$ref": "#/$defs/credential" } },
+        "awards": { "type": "array", "items": { "$ref": "#/$defs/credential" } }
       }
     },
     "blog": {
