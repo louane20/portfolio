@@ -792,6 +792,7 @@ projects:
 
 credentials:
   certifications_heading: { en: Certifications, fr: Certifications, ar: الشهادات }
+  awards_heading: { en: Awards, fr: Distinctions, ar: الجوائز }
   certifications:
     - id: cka-course
       name:
@@ -816,6 +817,25 @@ credentials:
       name: Fundamentals of Deep Learning
       issuer: NVIDIA
       date: 2022-12
+  awards:
+    - id: yel-2023
+      name:
+        en: Young Entrepreneur League 2023, finalist
+        fr: Young Entrepreneur League 2023, finaliste
+        ar: Young Entrepreneur League 2023، متأهلة إلى النهائي
+      issuer: Injaz El Djazair
+      date: 2023
+    - id: hackini-2023
+      name:
+        en: HackINI CTF, 12th edition
+        fr: HackINI CTF, 12e édition
+        ar: HackINI CTF، الطبعة الثانية عشرة
+      issuer: Shellmate, ESI
+      date: 2023
+    - id: junctionx-2021
+      name: JunctionX Algiers hackathon
+      issuer: MOBORN Tourism
+      date: 2021
 
 # The blog (blog/ and fr/blog/). Posts are Markdown files in content/blog/.
 blog:
