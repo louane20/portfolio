@@ -341,8 +341,6 @@ export function cvHtml({ profile, lang, root, now = new Date() }) {
       <ul>${profile.credentials.certifications.map((c) => html`<li>${t(c.name, lang)}<span>${c.issuer}, ${month(c.date, lang)}</span></li>`)}</ul>
     </div>
     <div>
-      ${heading(t(profile.credentials.awards_heading, lang))}
-      <ul>${profile.credentials.awards.map((a) => html`<li>${t(a.name, lang)}<span>${a.issuer}, ${a.date}</span></li>`)}</ul>
       ${heading(s.languages)}
       <ul class="inline">${p.languages.map((l) => html`<li>${t(l.name, lang)}<span>${t(l.level, lang)}</span></li>`)}</ul>
     </div>

@@ -333,8 +333,6 @@ function education(ctx) {
     <div class="creds">
       <h2 class="section-title" id="certifications-h">${t(c.certifications_heading, lang)}</h2>
       <ul class="cred-list" aria-labelledby="certifications-h">${c.certifications.map(cred)}</ul>
-      <h2 class="section-title" id="awards-h">${t(c.awards_heading, lang)}</h2>
-      <ul class="cred-list" aria-labelledby="awards-h">${c.awards.map(cred)}</ul>
     </div>
   </div>
 </section>`;

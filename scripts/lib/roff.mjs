@@ -47,7 +47,6 @@ const SECTIONS = {
   en: {
     name: 'NAME', synopsis: 'SYNOPSIS', description: 'DESCRIPTION', options: 'EXPERTISE', experience: 'EXPERIENCE',
     education: 'EDUCATION', research: 'RESEARCH', projects: 'PROJECTS', certifications: 'CERTIFICATIONS',
-    awards: 'AWARDS', languages: 'LANGUAGES', author: 'AUTHOR', seeAlso: 'SEE ALSO',
     present: 'present', thesis: 'Thesis', production: 'In production', also: 'Also',
     web: 'The web version, with diagrams and the live pipeline status, is at',
     notes: 'Articles',
@@ -55,7 +54,6 @@ const SECTIONS = {
   fr: {
     name: 'NOM', synopsis: 'SYNOPSIS', description: 'DESCRIPTION', options: 'EXPERTISE', experience: 'EXPÉRIENCE',
     education: 'FORMATION', research: 'RECHERCHE', projects: 'PROJETS', certifications: 'CERTIFICATIONS',
-    awards: 'DISTINCTIONS', languages: 'LANGUES', author: 'AUTEUR', seeAlso: 'VOIR AUSSI',
     present: 'aujourd’hui', thesis: 'Mémoire', production: 'En production', also: 'Également',
     web: 'La version web, avec les schémas et le statut du pipeline en direct, se trouve sur',
     notes: 'Articles',
@@ -130,8 +128,6 @@ export function renderManPage(profile, lang, { date, version, siteUrl, notes }) 
 
   line(`.SH ${s.certifications}`);
   for (const c of profile.credentials.certifications) line('.IP \\(bu 2', `${roffText(t(c.name, lang))}, ${roffText(c.issuer)}, ${roffText(String(c.date))}.`);
-  line(`.SH ${s.awards}`);
-  for (const a of profile.credentials.awards) line('.IP \\(bu 2', `${roffText(t(a.name, lang))}, ${roffText(a.issuer)}, ${roffText(String(a.date))}.`);
 
   line(`.SH ${s.languages}`, roffText(p.languages.map((l) => `${t(l.name, lang)} (${t(l.level, lang)})`).join(', ')) + '.');
 
